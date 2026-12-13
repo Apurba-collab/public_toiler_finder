@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "Loo Finder",
+    "slug": "loo-finder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "enabled": true,
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.loofinder.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Loo Finder uses your location to find nearby public restrooms, calculate walking times, and verify check-in ratings.",
+        "NSCameraUsageDescription": "Loo Finder uses the camera so you can share helpful restroom entrance or sink photos.",
+        "NSPhotoLibraryUsageDescription": "Loo Finder accesses your photo library so you can attach restroom photos to reviews."
+      }
+    },
+    "android": {
+      "package": "com.loofinder.app",
+       "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAaiH5cwVJ9ku_KIdtWKJyJCHB51ydaKVg"
+        }
+      },
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Loo Finder to locate nearby public restrooms and show walking directions."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Loo Finder to attach photos of restrooms to help the community.",
+          "cameraPermission": "Allow Loo Finder to take photos of restrooms you add or review."
+        }
+      ]
+    ]
+  }
+}

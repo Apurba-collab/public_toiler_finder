@@ -1,0 +1,25 @@
+# Python / Virtual Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+
+# Django runtime / uploads / collected static files
+media/
+staticfiles/
+db.sqlite3
+*.sqlite3
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
